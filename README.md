@@ -49,19 +49,6 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-[./profile-summary-card-output/tokyonight/0-profile-details.svg]
-
-[./profile-summary-card-output/tokyonight/3-stats.svg]
-[./profile-summary-card-output/tokyonight/1-repos-per-language.svg]
-
-[./profile-summary-card-output/tokyonight/2-most-commit-language.svg]
-
-</div>
-
 ## 🔗 Connect With Me
 
 - **GitHub**: [@kormorsa](https://github.com/kormorsa)

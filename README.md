@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-- 🌏 Developer based in **Taiwan** — developing & learning for nearly a decade
+- 🌏 Developer based in Taiwan — developing & learning for five years
 - 💻 Focused on **Web Development** — building clean, modern full-stack & edge applications (**Astro**, **Tailwind CSS**, **Cloudflare**)
 - 🔐 Passionate about **Security R&D** — web security, reverse engineering, anti-cheat architecture, and code virtualization
 - 🧠 Deeply interested in **system kernels & low-level internals** (Windows kernel, **KVM / hypervisors**, binary & memory protection) — and continuously learning

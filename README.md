@@ -49,19 +49,6 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kormorsa&theme=tokyonight&name=kormorsa&v=2)
-
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kormorsa&theme=tokyonight&name=kormorsa&v=2)
-![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kormorsa&theme=tokyonight&name=kormorsa&v=2)
-
-![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kormorsa&theme=tokyonight&name=kormorsa&v=2)
-
-</div>
-
 ## 🔗 Connect With Me
 
 - **GitHub**: [@kormorsa](https://github.com/kormorsa)

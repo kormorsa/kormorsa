@@ -65,6 +65,7 @@
 ## 🔗 Connect With Me
 
 - **GitHub**: [@kormorsa](https://github.com/kormorsa)
+- **Email**: [kormorsa@gmail.com](mailto:kormorsa@gmail.com)
 
 ---
 

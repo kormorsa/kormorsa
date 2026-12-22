@@ -53,12 +53,12 @@
 
 <div align="center">
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kormorsa&theme=tokyonight)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kormorsa&theme=tokyonight&name=kormorsa&v=2)
 
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kormorsa&theme=tokyonight)
-![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kormorsa&theme=tokyonight)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kormorsa&theme=tokyonight&name=kormorsa&v=2)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kormorsa&theme=tokyonight&name=kormorsa&v=2)
 
-![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kormorsa&theme=tokyonight)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kormorsa&theme=tokyonight&name=kormorsa&v=2)
 
 </div>
 
